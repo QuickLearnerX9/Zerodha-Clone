@@ -1,0 +1,31 @@
+.create-ticket .ticket-heading {
+  font-size: 1.15rem;
+  font-weight: 400;
+  color: #424242;
+  display: flex;
+  align-items: center;
+}
+
+.create-ticket .ticket-heading i {
+  font-size: 1rem;
+  color: #424242;
+}
+
+.create-ticket .ticket-links {
+  padding-left: 1.75rem; /* aligns links cleanly under the heading text */
+}
+
+.create-ticket .ticket-links li {
+  margin-bottom: 12px;
+}
+
+.create-ticket .ticket-links a {
+  color: #387ed1;
+  text-decoration: none;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.create-ticket .ticket-links a:hover {
+  color: #222;
+}
